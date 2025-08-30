@@ -19,11 +19,11 @@ economind-backend
 │   │   ├── budget.py
 │   │   └── investment.py
 │   └── utils
-│       └── __init__.py
+│       └── data_generator.py
 ├── requirements.txt
 ├── config.py
 ├── run.py
-└── README.md
+└── .gitignore
 ```
 
 ## Features
